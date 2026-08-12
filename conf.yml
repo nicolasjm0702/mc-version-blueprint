@@ -1,0 +1,18 @@
+info:
+  name: "Server Version"
+  identifier: "mcserverversion"
+  description: "Shows the Minecraft server version below Network (Outbound) on the server console."
+  version: "1.0"
+  target: "beta-2026-01"
+  author: "nicolas"
+
+admin:
+  view: "admin/view.blade.php"
+
+dashboard:
+  components: "components"
+
+requests:
+  app: "controllers"
+  routers:
+    client: "routes/client.php"
